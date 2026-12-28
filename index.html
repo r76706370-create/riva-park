@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#473628">
+  <meta name="description" content="Рассмотрите корпуса Riva Park, этапы строительства, паркинг и квартиры с четырьмя стилями отделки в 3D. Концепция жилого квартала у воды.">
+  <title>Riva Park — резиденции у воды</title>
+  <link rel="icon" type="image/svg+xml" href="./mark.svg">
+  <link rel="preload" href="./riva.webp" as="image" media="(min-aspect-ratio: 1/1)" fetchpriority="high">
+  <link rel="preload" href="./portrait.webp" as="image" media="(max-aspect-ratio: 1/1)" fetchpriority="high">
+  <link rel="preload" href="./dawn.webp" as="image">
+  <link rel="preload" href="./workshop.webp" as="image" fetchpriority="high">
+  <link rel="preload" href="./siteatlas.webp" as="image">
+  <link rel="prefetch" href="./windows.webp">
+  <link rel="preload" href="./manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./cormorant-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./residences-761a61e1f13d.css">
+  <link rel="prefetch" href="./spaces.webp">
+  <link rel="prefetch" href="./material.webp">
+  <link rel="prefetch" href="./outlook.webp">
+  <script defer src="./residences-a34ff7e5d68d.js"></script>
+</head>
+<body>
+  <main id="app" data-view="film">
+    <div id="landscape">
+      <div id="frame">
+        <img id="vertical" src="./portrait.webp" draggable="false" alt="Три корпуса Riva Park над набережной">
+        <img id="panorama" src="./riva.webp" draggable="false" alt="Три корпуса Riva Park, сад с детской площадкой и набережная в вечернем свете">
+        <svg id="faces" viewBox="0 0 1672 941" aria-hidden="true"></svg>
+      </div>
+    </div>
+    <div id="atmosphere"></div>
+    <div id="hall">
+      <img id="entrance" fetchpriority="low" src="./lobby.webp" draggable="false" alt="Гранд-лобби с панорамными окнами, мягкими креслами и стойкой консьержа">
+    </div>
+    <div id="horizon" aria-hidden="true"><canvas id="silk" width="448" height="272"></canvas></div>
+    <div id="world"></div>
+    <div id="shade"></div>
+    <div id="points"></div>
+    <header>
+      <button class="brand" data-act="overview" aria-label="Riva Park, вернуться к кварталу">
+        <span class="emblem" aria-hidden="true">
+          <svg viewBox="0 0 52 50" fill="url(#ore)">
+            <defs><linearGradient id="ore" x1="0" x2="1" y1=".1" y2=".5" spreadMethod="reflect">
+              <stop stop-color="#f6c587"/><stop offset=".25" stop-color="#fffcef"/><stop offset=".4" stop-color="#bd854c"/><stop offset=".57" stop-color="#ffe4ae"/><stop offset=".7" stop-color="white"/><stop offset="1" stop-color="#ce9758"/>
+              <animateTransform attributeName="gradientTransform" type="translate" from="-2 0" to="0 0" dur="6s" repeatCount="indefinite"/>
+            </linearGradient></defs>
+            <path d="M2 46V18L15 11.76V46H7.8V19.2L6.2 20V46ZM19.5 46V9L32.5 2.76V46H25.3V10.2L23.7 11V46ZM37 46V20L50 13.76V46H42.8V21.2L41.2 22V46Z"/>
+          </svg>
+          <canvas width="156" height="150" id="alloy"></canvas>
+        </span>
+        <span>RIVA<small>PARK</small></span>
+      </button>
+      <nav class="projectnav" aria-label="О квартале">
+        <button data-act="about">О проекте</button>
+        <button data-act="district">Инфраструктура</button>
+        <button data-act="sports:1">Спорт на крышах</button>
+        <button data-act="build" class="progressLink">Этапы строительства</button>
+      </nav>
+      <button class="solid skipfilm" data-act="overview">Пропустить <i data-icon="ArrowRight"></i></button>
+      <div class="topnav">
+        <button data-act="favs" class="circle glass favhead" aria-label="Избранное" title="Избранное"><i data-icon="Heart"></i><b id="favnum" hidden></b></button>
+        <button data-act="catalog" class="solid choose">Выбрать квартиру</button>
+        <button data-act="menu" class="circle glass hamburger" aria-label="Меню" title="Меню"><span></span><span></span></button>
+      </div>
+    </header>
+    <section id="screen" aria-label="Обзор квартала"></section>
+    <div id="tools"></div>
+    <div id="bottom"></div>
+    <div id="tip" hidden></div>
+    <div id="live" aria-live="polite" class="sr"></div>
+    <dialog id="panel" aria-labelledby="modal-heading"><div id="modal"></div></dialog>
+    <noscript>Для просмотра модели включите JavaScript в браузере.</noscript>
+  </main>
+</body>
+</html>
